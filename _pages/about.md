@@ -86,4 +86,3 @@ I am the recipient of several prestigious awards, including the Australian Resea
     <div class="news-item"><strong>[2020-03]</strong> 🏅 Won the Best Paper Honorable Mention at WACV 2020.</div>
   </div>
 </div>
-
