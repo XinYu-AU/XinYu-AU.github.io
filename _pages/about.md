@@ -34,9 +34,9 @@ I am the recipient of several prestigious awards, including the Australian Resea
 <div class="news-marquee" role="region" aria-label="Latest news" tabindex="0">
 <div class="news-track">
   <div class="news-items">
-    <div class="news-item"><strong>[2026-12]</strong> 📝🎉 Six papers accepted to ICLR 2027 -- congratulations to my team and collaborators: Xin, Shuyun, Zhuojie, Chen Liu, Ruiming, Junzhe!</div> 
-    <div class="news-item"><strong>[2026-09]</strong> ✨🎉 I have been awarded the Australian Research Council (ARC) Future Fellowship!</div> 
-    <div class="news-item"><strong>[2026-09]</strong> ✨🎉 I have been awarded two ARC Discovery Projects on Human Movement Understanding and Pose Estimation for Populations with Limb Deficiencies!</div> 
+    <div class="news-item"><strong>[2026-12]</strong> 📝🎉 Six papers accepted to ICLR 2027 -- congratulations to my team and collaborators: Xin, Shuyun, Zhuojie, Chen Liu, Ruiming, Junzhe!</div>
+    <div class="news-item"><strong>[2026-09]</strong> ✨🎉 I have been awarded the Australian Research Council (ARC) Future Fellowship!</div>
+    <div class="news-item"><strong>[2026-09]</strong> ✨🎉 I have been awarded two ARC Discovery Projects on Human Movement Understanding and Pose Estimation for Populations with Limb Deficiencies!</div>
     <div class="news-item"><strong>[2026-09]</strong> 📝🎉 Eight papers accepted to NeurIPS 2026 -- congratulations to my team and collaborators: Heming, Quan, Zhuojie, Eva, Honghao, Bowen, Shijie, Ruihan!</div>  
     <div class="news-item"><strong>[2026-06]</strong> 📝🎉 Six papers accepted to ECCV 2026 -- congratulations to Heming, Xiaobiao, Tianye, Tianchen, Tianqi, and Xin!</div>  
     <div class="news-item"><strong>[2026-05]</strong> 🎉 One ARC Linkage Project awarded with <a href="https://fome.ai/" target="_blank" rel="noopener">FOME.ai</a>!</div>  
